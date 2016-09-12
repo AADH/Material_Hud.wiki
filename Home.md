@@ -1,4 +1,4 @@
-Welcome to the Material_Hud wiki!
+Welcome to the Material HUD wiki!
 # Material HUD
 
 Pretty much a HUD that has taken inspiration from Google material design 
